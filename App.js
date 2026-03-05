@@ -4,8 +4,12 @@ import { StyleSheet, Text, View } from 'react-native';
 export default function App() {
   return (
     <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
-      <StatusBar style="auto" />
+
+       <View style={styles.box1}></View>
+       <View style={styles.box2}></View>
+       <View style={styles.box3}></View>
+
+       <StatusBar style='auto'/>
     </View>
   );
 }
@@ -13,8 +17,27 @@ export default function App() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
+    flexDirection: 'row',
     backgroundColor: '#fff',
     alignItems: 'center',
-    justifyContent: 'center',
+    justifyContent: 'space-evenly'
+  },
+
+  box1:{
+    width: 80,
+    height:80,
+    backgroundColor:'blue',
+  },
+  box2:{
+    width: 80,
+    height:80,
+    backgroundColor: 'green'
+  },
+  box3:{
+    width: 80,
+    height:80,
+    backgroundColor: 'red'
   },
 });
+
+
